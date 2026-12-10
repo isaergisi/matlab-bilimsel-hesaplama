@@ -2,6 +2,8 @@
 
 Pamukkale Üniversitesi Bilgisayar Mühendisliği bölümünde aldığım **Bilimsel Hesaplama** dersi kapsamında hazırladığım haftalık ders notları, MATLAB çalışmaları ve örnekleri bu repoda bulunmaktadır.
 
+> **PDF Görüntüleme:** GitHub üzerinde PDF dosyalarının önizlemesinde zaman zaman görüntüleme sorunları yaşanabilir. Böyle bir durumda PDF dosyasını GitHub üzerinden indirerek bilgisayarınızdaki bir PDF okuyucu ile açabilirsiniz.
+
 ## İçerik
 
 - MATLAB temel kullanım notları
