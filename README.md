@@ -1,3 +1,5 @@
+# Başlamadan takip etmeyi unutma.
+
 # MATLAB Bilimsel Hesaplama
 
 Pamukkale Üniversitesi Bilgisayar Mühendisliği bölümünde aldığım **Bilimsel Hesaplama** dersi kapsamında hazırladığım haftalık ders notları, MATLAB çalışmaları ve örnekler bu depoda bulunmaktadır.
